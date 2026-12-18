@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مرتب اسمه ديوني</string>
+    <string name="app_tagline">اعملي تطبيق مرتب اسمه ديوني لتسجيل الديون</string>
+    <string name="features_title">المميزات</string>
+    <string name="built_with">تم بناء هذا التطبيق تلقائيًا عبر GitForge</string>
+    <string-array name="features">
+        <item>اعملي تطبيق مرتب اسمه ديوني لتسجيل الديون</item>
+        <item>سريع وخفيف</item>
+        <item>يعمل على كل الأجهزة</item>
+    </string-array>
+</resources>
